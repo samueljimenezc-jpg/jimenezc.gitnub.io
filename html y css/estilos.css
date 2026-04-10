@@ -1,0 +1,136 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#003366;
+color:white;
+display:flex;
+align-items:center;
+padding:10px;
+}
+
+.logo{
+width:60px;
+margin-right:15px;
+}
+
+nav{
+background:#0066cc;
+}
+
+nav ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+}
+
+nav li{
+margin:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:15px 20px;
+display:block;
+}
+
+nav a:hover{
+background:#004c99;
+}
+
+section{
+padding:30px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+position: absolute;
+bottom: 0;
+width: 100%;
+height: 50px;
+display: flex;
+justify-content: center; 
+align-items: center;    
+text-align: center;
+}
+
+
+
+.contenedor-cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:180px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+text-align:center;
+padding:20px;
+}
+
+.perfil{
+width:100px;
+height:100px;
+background:#ccc;
+border-radius:50%;
+margin:0 auto 10px auto;
+}
+
+.slider{
+    position: relative;
+    width: 600px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slides{
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slide{
+    width: 600px;
+}
+
+button.prev, button.next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.prev{
+    left: 10px;
+}
+
+.next{
+    right: 10px;
+}
+@keyframes slider{
+
+    0%{margin-left:0;}
+    30%{margin-left:0;}
+
+    35%{margin-left:-100%;}
+    65%{margin-left:-100%;}
+
+    70%{margin-left:-200%;}
+    100%{margin-left:-200%;}
+
+}
